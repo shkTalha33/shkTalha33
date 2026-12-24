@@ -1,15 +1,23 @@
 <div align="center">
-  <img src="./assets/hero-aurora.svg" width="100%" alt="Muhammad Talha — Full-Stack Developer crafting AI-powered products"/>
-  <br/><br/>
-  <a href="https://talhaweb.tech"><img src="https://img.shields.io/badge/Portfolio-talhaweb.tech-111827?style=for-the-badge" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/muhammad-talha-772085392"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://www.fiverr.com/shk_talha"><img src="https://img.shields.io/badge/Fiverr-Hire%20me-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr"/></a>
-  <a href="https://www.upwork.com/freelancers/~018f9e9b725087079b"><img src="https://img.shields.io/badge/Upwork-Hire%20me-14a800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork"/></a>
+  <img src="./assets/hero-brand.svg" width="100%" alt="Muhammad Talha — freelance full-stack AI developer"/>
 </div>
 
-<br/>
+<p align="center">
+  <a href="https://talhaweb.tech"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/muhammad-talha-772085392"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.fiverr.com/shk_talha"><strong>Fiverr</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.upwork.com/freelancers/~018f9e9b725087079b"><strong>Upwork</strong></a>
+</p>
 
-I'm a full-stack developer with **3 years of experience**, currently at **Utecho** in Pakistan. I help founders ship **AI SaaS MVPs** — and rescue **vibe-coded apps** (Lovable / Bolt) stuck on auth, payments, or deployment, turning them into production systems clients can actually pay for.
+## What I build
+
+<table>
+  <tr>
+    <td width="33%" align="center"><h3>AI SaaS MVPs</h3><p>Auth, database, Stripe payments and one sharp AI feature — deployed and ready to charge.</p></td>
+    <td width="33%" align="center"><h3>App Rescue</h3><p>Lovable / Bolt apps audited, fixed and productionized — auth, payments, deployment.</p></td>
+    <td width="33%" align="center"><h3>AI Chatbots & PWAs</h3><p>Shopify chatbots trained on your products, and websites converted to installable apps.</p></td>
+  </tr>
+</table>
 
 ## Selected work
 
@@ -40,30 +48,14 @@ I'm a full-stack developer with **3 years of experience**, currently at **Utecho
   </tr>
 </table>
 
-## What I do
-
-- **AI SaaS MVPs** — auth, database, Stripe payments, one sharp AI feature, deployed
-- **Lovable / Bolt rescue** — audit, fix, and productionize vibe-coded apps
-- **Shopify AI chatbots** — trained on your products and FAQs, built to sell
-- **PWAs** — convert a website into an installable mobile app
-
 ## Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,tailwind,postgres,mongodb,supabase,firebase,vercel&perline=12" alt="Tech stack"/>
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,tailwind,postgres,supabase,firebase,vercel,git&theme=dark" alt="TypeScript, React, Next.js, Node.js, Tailwind, PostgreSQL, Supabase, Firebase, Vercel, Git"/>
 </div>
 
-## Activity
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shkTalha33&theme=tokyonight&hide_border=true&background=0D111700" alt="GitHub streak"/>
-</div>
-
-<p align="center"><sub>Most of my client work lives in private repositories — private contributions are included above. Hackathons: Deriv AI Talent Sprint · Love with DeepSeek</sub></p>
+<p align="center"><sub>3 years of experience · Full Stack Developer at Utecho · Most client work is in private repositories, included in my contribution graph · Hackathons: Deriv AI Talent Sprint, Love with DeepSeek</sub></p>
 
 ---
 
-<div align="center">
-  <strong>Have an idea, or an app that's stuck?</strong><br/>
-  <a href="https://talhaweb.tech">talhaweb.tech</a> · <a href="https://www.linkedin.com/in/muhammad-talha-772085392">LinkedIn</a>
-</div>
+<p align="center"><strong>Have an idea, or an app that's stuck?</strong> &nbsp;<a href="https://talhaweb.tech">talhaweb.tech</a></p>
