@@ -1,56 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Muhammad Talha — AI SaaS MVP Developer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Muhammad Talha — Full-Stack Developer">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1220"/>
-      <stop offset="0.55" stop-color="#0e1a2e"/>
-      <stop offset="1" stop-color="#10263b"/>
-      <animate attributeName="x1" values="0;0.25;0" dur="12s" repeatCount="indefinite"/>
-      <animate attributeName="y2" values="1;0.75;1" dur="12s" repeatCount="indefinite"/>
+      <stop offset="0" stop-color="#0a0f1e"/>
+      <stop offset="0.5" stop-color="#111827"/>
+      <stop offset="1" stop-color="#1a1033"/>
     </linearGradient>
-    <radialGradient id="orb" cx="0.35" cy="0.3" r="0.9">
-      <stop offset="0" stop-color="#7ef0d4"/>
-      <stop offset="0.45" stop-color="#2ec4b6"/>
-      <stop offset="1" stop-color="#0b5e63"/>
-    </radialGradient>
-    <radialGradient id="orb2" cx="0.35" cy="0.3" r="0.9">
-      <stop offset="0" stop-color="#a5c8ff"/>
-      <stop offset="0.5" stop-color="#3b82f6"/>
-      <stop offset="1" stop-color="#1e3a8a"/>
-    </radialGradient>
-    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="18"/>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.55" stop-color="#c7d2fe"/>
+      <stop offset="1" stop-color="#67e8f9"/>
+    </linearGradient>
+    <filter id="blur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="55"/>
     </filter>
   </defs>
-  <rect width="1200" height="340" rx="24" fill="url(#bg)"/>
-  <circle cx="980" cy="70" r="130" fill="#2ec4b6" opacity="0.16" filter="url(#soft)">
-    <animate attributeName="cy" values="70;95;70" dur="9s" repeatCount="indefinite"/>
+  <rect width="1200" height="420" rx="28" fill="url(#bg)"/>
+  <circle cx="220" cy="60" r="190" fill="#6366f1" opacity="0.32" filter="url(#blur)">
+    <animate attributeName="cx" values="220;330;220" dur="16s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="1080" cy="280" r="110" fill="#3b82f6" opacity="0.14" filter="url(#soft)">
-    <animate attributeName="cy" values="280;250;280" dur="11s" repeatCount="indefinite"/>
+  <circle cx="1010" cy="360" r="200" fill="#06b6d4" opacity="0.26" filter="url(#blur)">
+    <animate attributeName="cx" values="1010;900;1010" dur="18s" repeatCount="indefinite"/>
   </circle>
+  <circle cx="640" cy="430" r="160" fill="#a855f7" opacity="0.20" filter="url(#blur)">
+    <animate attributeName="cy" values="430;380;430" dur="14s" repeatCount="indefinite"/>
+  </circle>
+  <g stroke="#ffffff" stroke-width="1" opacity="0.045">
+    <path d="M0 70H1200M0 140H1200M0 210H1200M0 280H1200M0 350H1200"/>
+    <path d="M150 0V420M300 0V420M450 0V420M600 0V420M750 0V420M900 0V420M1050 0V420"/>
+  </g>
   <g>
-    <circle cx="965" cy="150" r="58" fill="url(#orb)"/>
-    <ellipse cx="942" cy="122" rx="20" ry="12" fill="#ffffff" opacity="0.55" transform="rotate(-25 942 122)"/>
-    <animateTransform attributeName="transform" type="translate" values="0 0;0 -16;0 0" dur="6s" repeatCount="indefinite"/>
+    <rect x="472" y="62" width="256" height="38" rx="19" fill="#ffffff" opacity="0.07"/>
+    <rect x="472" y="62" width="256" height="38" rx="19" fill="none" stroke="#ffffff" stroke-opacity="0.16"/>
+    <circle cx="500" cy="81" r="6" fill="#34d399">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="518" y="88" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#dbeafe">Available for new projects</text>
   </g>
-  <g opacity="0.95">
-    <circle cx="1068" cy="228" r="34" fill="url(#orb2)"/>
-    <ellipse cx="1055" cy="212" rx="11" ry="7" fill="#ffffff" opacity="0.5" transform="rotate(-25 1055 212)"/>
-    <animateTransform attributeName="transform" type="translate" values="0 0;0 12;0 0" dur="7.5s" repeatCount="indefinite"/>
-  </g>
-  <g opacity="0.9">
-    <circle cx="884" cy="238" r="20" fill="url(#orb)"/>
-    <ellipse cx="877" cy="229" rx="7" ry="4" fill="#ffffff" opacity="0.5" transform="rotate(-25 877 229)"/>
-    <animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="5s" repeatCount="indefinite"/>
-  </g>
-  <ellipse cx="980" cy="185" rx="150" ry="42" fill="none" stroke="#2ec4b6" stroke-width="1.5" opacity="0.35" transform="rotate(-14 980 185)">
-    <animate attributeName="opacity" values="0.35;0.12;0.35" dur="8s" repeatCount="indefinite"/>
-  </ellipse>
-  <text x="72" y="112" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" letter-spacing="4" fill="#2ec4b6">FULL-STACK DEVELOPER · PAKISTAN</text>
-  <text x="70" y="182" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="66" font-weight="700" fill="#f4f7fb">Muhammad Talha</text>
-  <text x="72" y="232" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#b8c7dc">I build AI SaaS MVPs — and fix Lovable / Bolt apps</text>
-  <text x="72" y="272" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#7d90aa">Next.js · React · Node.js · Supabase · Stripe · OpenAI</text>
-  <rect x="72" y="296" width="46" height="4" rx="2" fill="#2ec4b6">
-    <animate attributeName="width" values="46;110;46" dur="6s" repeatCount="indefinite"/>
-  </rect>
+  <text x="600" y="192" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-style="italic" fill="#a5b4fc">Hello, I'm</text>
+  <text x="600" y="262" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="82" font-weight="800" letter-spacing="-1" fill="url(#name)">Muhammad Talha</text>
+  <text x="600" y="318" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="25" fill="#cbd5e1">Full-Stack Developer crafting AI-powered products</text>
+  <text x="600" y="356" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" letter-spacing="3" fill="#7c8db0">NEXT.JS · REACT · NODE.JS · OPENAI · SUPABASE · STRIPE</text>
 </svg>
