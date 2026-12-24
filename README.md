@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./hero.svg" width="100%" alt="Muhammad Talha — Full-Stack Developer crafting AI-powered products"/>
+  <img src="./hero.svg?v=3" width="100%" alt="Muhammad Talha — Full-Stack Developer crafting AI-powered products"/>
   <br/><br/>
   <a href="https://talhaweb.tech"><img src="https://img.shields.io/badge/Portfolio-talhaweb.tech-111827?style=for-the-badge" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/muhammad-talha-772085392"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
