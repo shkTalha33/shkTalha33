@@ -1,91 +1,64 @@
-<h1 align="center">Hi 👋, I'm Muhammad Talha</h1>
-<h3 align="center">MERN Stack Developer · Agentic AI Builder · Based in Faisalabad 🇵🇰</h3>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Muhammad%20Talha&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20SaaS%20MVP%20Developer%20%7C%20Next.js%20%26%20OpenAI%20%7C%20I%20Fix%20Lovable%2FBolt%20Apps&descAlignY=58&descSize=18" width="100%"/>
+
+<a href="https://talhaweb.tech"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=900&color=2EC4B6&center=true&vCenter=true&width=720&lines=Full-Stack+Developer+%E2%80%94+React%2C+Next.js%2C+Node.js;AI+SaaS+MVPs+clients+can+actually+pay+for;I+fix+%26+productionize+Lovable+%2F+Bolt+apps;Shopify+AI+chatbots+%C2%B7+PWAs+%C2%B7+Supabase+%C2%B7+Stripe" alt="Typing SVG"/></a>
+
+<p>
+<a href="https://talhaweb.tech"><img src="https://img.shields.io/badge/Portfolio-talhaweb.tech-0f2027?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/muhammad-talha-772085392"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://www.fiverr.com/shk_talha"><img src="https://img.shields.io/badge/Fiverr-Hire%20Me-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white"/></a>
+<a href="https://www.upwork.com/freelancers/~018f9e9b725087079b"><img src="https://img.shields.io/badge/Upwork-Hire%20Me-14a800?style=for-the-badge&logo=upwork&logoColor=white"/></a>
+<img src="https://komarev.com/ghpvc/?username=shkTalha33&style=for-the-badge&color=2c5364&label=Profile+Views"/>
+</p>
+</div>
+
+## 👋 About me
+
+Full-stack developer with **3 years of experience**, currently **Full Stack Developer at Utecho**. I build **AI SaaS MVPs** and rescue **vibe-coded apps** (Lovable / Bolt) that are stuck on auth, payments, or deployment — and turn them into production systems clients can actually pay for.
+
+- 🔭 Building: AI SaaS platforms, Shopify AI chatbots, installable PWAs
+- 🛠️ Core stack: **React.js · Next.js · Node.js · TypeScript · Supabase · Stripe · OpenAI**
+- 💼 Open to freelance projects — AI SaaS MVP, app rescue/fixing, Shopify chatbot, PWA
+- 📍 Pakistan · 🌐 [talhaweb.tech](https://talhaweb.tech)
+
+## 🚀 Featured work
+
+| Project | What it is |
+|---|---|
+| **Valix** | UK accounting SaaS — HMRC submissions, payroll RTI, VAT returns |
+| **Shaadi Sheets** | AI wedding-planning platform — budgets, guest lists, Rayna AI assistant |
+| **Noorani Botanics** | Luxury e-commerce — botanical skincare & artisanal fragrance |
+| **VLink** | Smart contactless NFC business cards |
+
+## 🏆 Hackathons
+
+- **Deriv AI Talent Sprint**
+- **Love with DeepSeek** hackathon
+
+## 🧰 Tech stack
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=shktalha33&label=Profile%20views&color=0e75b6&style=flat" alt="shktalha33" />
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,tailwind,postgres,mongodb,firebase,supabase,git,github,vercel&perline=14"/>
 </p>
 
----
+## 📊 GitHub in 3D
 
-### 👨‍💻 About Me
+<div align="center">
+<img src="./profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D contribution graph"/>
+</div>
 
-- 🏢 Currently working as a **MERN Stack Developer at Utecho** — building scalable, production-grade web applications
-- 🤖 Passionate about **Agentic AI** — designing autonomous agents with reasoning, tool-calling, and workflow orchestration
-- 🎓 **BSCS Graduate** from Government College University Faisalabad (2021–2025)
-- 🏆 Hackathon participant — **Deriv AI Talent Sprint** & **Love with DeepSeek** on LabLab AI
-- 🌍 All my projects: [muhammadtalha-theta.vercel.app](https://muhammadtalha-theta.vercel.app/)
-- 📫 Reach me at: **shykhtalha33@gmail.com**
+<div align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=shkTalha33&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" height="165"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=shkTalha33&theme=tokyonight&hide_border=true" height="165"/>
+</div>
 
----
+<div align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=shkTalha33&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+</div>
 
-### 🚀 What I Build
+> Most of my client work lives in private repositories — private contributions are included in the counts above.
 
-- **Full-Stack Web Apps** — MERN stack with clean architecture and production-ready deployment
-- **Agentic AI Systems** — autonomous agents with LLM integrations, memory, and tool-calling
-- **REST & GraphQL APIs** — secure, modular backend systems
-- **Workflow Automation** — n8n-based pipelines and API integrations
-- **LLM-powered Features** — prompt engineering, retrieval pipelines, and contextual grounding
-
----
-
-### 🛠️ Tech Stack
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-**Backend**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-**AI & Automation**
-
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-
-**DevOps & Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-
----
-
-### 🏆 Hackathons
-
-| Event | Platform | Project |
-|---|---|---|
-| Deriv AI Talent Sprint | LabLab AI · Feb 2026 | **Ayaan** — AI Phone Assistant automating order-taking & restaurant operations |
-| Love with DeepSeek | LabLab AI · Feb 2025 | Multi-agent AI system with 7 specialized agents for business, healthcare & news |
-
----
-
-### 📌 Featured Projects
-
-- 🏠 [Real Estate Platform](https://real-esate-ebon.vercel.app/) — AI-powered property marketplace with advanced filtering
-- 💳 [VLink](https://vlink-ruddy.vercel.app/) — Smart NFC & QR-based digital business cards
-- 💍 [Shaadi Sheet](https://shadi-sheet-web.vercel.app/) — Comprehensive event management SaaS platform
-- 🪙 [Degens Vs Godzilla](https://gorilla-web-beige.vercel.app/) — Meme-based crypto battle platform on Solana
-
----
-
-### 🤝 Connect With Me
-
-<p align="left">
-<a href="https://www.linkedin.com/in/muhammad-talha-772085392/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
-<a href="https://x.com/talha_shk_x" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Twitter/X" height="30" width="40" /></a>
-<a href="https://www.facebook.com/shktalha33/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="Facebook" height="30" width="40" /></a>
-</p>
-
----
-
-<p align="center">⚡ Open to full-time roles, freelance projects, and AI collaborations</p>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%"/>
+</div>
