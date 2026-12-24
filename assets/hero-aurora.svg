@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Muhammad Talha — Full-Stack Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0f1e"/>
+      <stop offset="0.5" stop-color="#111827"/>
+      <stop offset="1" stop-color="#1a1033"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.55" stop-color="#c7d2fe"/>
+      <stop offset="1" stop-color="#67e8f9"/>
+    </linearGradient>
+    <filter id="blur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="55"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="420" rx="28" fill="url(#bg)"/>
+  <circle cx="220" cy="60" r="190" fill="#6366f1" opacity="0.32" filter="url(#blur)">
+    <animate attributeName="cx" values="220;330;220" dur="16s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1010" cy="360" r="200" fill="#06b6d4" opacity="0.26" filter="url(#blur)">
+    <animate attributeName="cx" values="1010;900;1010" dur="18s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="640" cy="430" r="160" fill="#a855f7" opacity="0.20" filter="url(#blur)">
+    <animate attributeName="cy" values="430;380;430" dur="14s" repeatCount="indefinite"/>
+  </circle>
+  <g stroke="#ffffff" stroke-width="1" opacity="0.045">
+    <path d="M0 70H1200M0 140H1200M0 210H1200M0 280H1200M0 350H1200"/>
+    <path d="M150 0V420M300 0V420M450 0V420M600 0V420M750 0V420M900 0V420M1050 0V420"/>
+  </g>
+  <g>
+    <rect x="472" y="62" width="256" height="38" rx="19" fill="#ffffff" opacity="0.07"/>
+    <rect x="472" y="62" width="256" height="38" rx="19" fill="none" stroke="#ffffff" stroke-opacity="0.16"/>
+    <circle cx="500" cy="81" r="6" fill="#34d399">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="518" y="88" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#dbeafe">Available for new projects</text>
+  </g>
+  <text x="600" y="192" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-style="italic" fill="#a5b4fc">Hello, I'm</text>
+  <text x="600" y="262" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="82" font-weight="800" letter-spacing="-1" fill="url(#name)">Muhammad Talha</text>
+  <text x="600" y="318" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="25" fill="#cbd5e1">Full-Stack Developer crafting AI-powered products</text>
+  <text x="600" y="356" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" letter-spacing="3" fill="#7c8db0">NEXT.JS · REACT · NODE.JS · OPENAI · SUPABASE · STRIPE</text>
+</svg>
