@@ -48,6 +48,12 @@
   </tr>
 </table>
 
+## Open source
+
+**SymPy** — merged Sep 2026
+- Improved `reduce_rational_inequalities` documentation — clarified the AND/OR structure of results
+- [Pull request #30493](https://github.com/sympy/sympy/pull/30493)
+
 ## Stack
 
 <div align="center">
